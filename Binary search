@@ -1,0 +1,14 @@
+arr = [10,20,30,40,50]
+low = 0
+high = len(arr)-1
+key = 30
+
+while low <= high:
+    mid = (low+high)//2
+    if arr[mid] == key:
+        print("Found")
+        break
+    elif key < arr[mid]:
+        high = mid-1
+    else:
+        low = mid+1
